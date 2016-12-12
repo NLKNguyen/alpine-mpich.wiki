@@ -3,6 +3,10 @@ Single-Host Orchestration (using Docker Compose)
 
 To replicate production environment
 
+Sample screencast:
+
+[![asciicast](https://asciinema.org/a/91986.png)](https://asciinema.org/a/91986)
+
 # Quickstart
 
 This is a quickstart guide of how you can typically use this setup to deploy MPI programs in a cluster of connected Docker containers. For further details, see the next sections.
