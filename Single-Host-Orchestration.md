@@ -53,11 +53,15 @@ This is a quickstart guide of how you can typically use this setup to deploy MPI
 ![mpi cluster](https://cloud.githubusercontent.com/assets/4667129/19843876/c5b77c78-9ee3-11e6-8068-20e37f5e8655.png)
 
 # Project structure
+
 ```
 cluster
-├── project             # source code directory
-│   └── mpi_hello_world.c
 ├── Dockerfile          # Image specification
+├── project             # Sample program source code
+│   └── mpi_hello_world.c
+├── ssh                 # keys for accessing
+│   ├── id_rsa          # (could generate your own)
+│   └── id_rsa.pub
 ├── .env                # General configuration
 ├── docker-compose.yml  # Container orchestration 
 └── cluster.sh          # Commands wrapper ultility
